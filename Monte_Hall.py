@@ -38,12 +38,12 @@ while(runs > 0):
     if(action == "s"):
         #switch to left over door
         final_door = [d for d in alldoors if d != choosen_door and d != opened_door]
-        if(final_door == car_door):
+        if(car_door in final_door):
             switch_wins +=1
     elif(action == "t"):
         #keep current door
         final_door = choosen_door
-        if(final_door == car_door):
+        if(car_door in final_door):
             stay_wins +=1
 
 if(action == "s"):
